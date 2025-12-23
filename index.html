@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nig Fit</title>
+
+  <link rel="stylesheet" href="style.css" />
+  
+  <link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Nig Fit">
+
+</head>
+
+<body>
+  <div class="container">
+
+    <h1>Nig Fit</h1>
+
+    <button id="themeToggle" class="secondary">Dark Mode</button>
+
+    <!-- CALORIES -->
+    <div class="section">
+      <label>Enter daily calorie target:</label>
+      <div class="input-row">
+        <input type="number" id="calorieInput" placeholder="Calories" />
+        <button id="saveCaloriesBtn">Save Calories</button>
+      </div>
+      <p id="savedCaloriesText"></p>
+    </div>
+
+    <!-- PROTEIN -->
+    <div class="section">
+      <label>Enter daily protein target (g):</label>
+      <div class="input-row">
+        <input type="number" id="proteinInput" placeholder="Protein (g)" />
+        <button id="saveProteinBtn">Save Protein</button>
+      </div>
+      <p id="savedProteinText"></p>
+    </div>
+
+    <!-- NEW DAY -->
+    <div class="section">
+      <button id="newDayBtn" class="danger">New Day</button>
+      <p id="dayStatus"></p>
+    </div>
+
+    <!-- ADD MEAL -->
+    <div class="section">
+      <h2>Add Meal</h2>
+
+      <div class="input-row">
+        <input type="text" id="mealNameInput" placeholder="Meal name" />
+        <input type="number" id="mealCaloriesInput" placeholder="Calories" />
+        <input type="number" id="mealProteinInput" placeholder="Protein (g)" />
+        <button id="addMealBtn">Add Meal</button>
+      </div>
+
+      <div class="stats">
+        <p>Total calories eaten: <span id="totalCalories">0</span></p>
+        <p>Remaining calories: <span id="remainingCalories">0</span></p>
+        <p>Total protein eaten: <span id="totalProtein">0</span> g</p>
+        <p>Remaining protein: <span id="remainingProtein">0</span> g</p>
+      </div>
+
+      <ul id="mealList"></ul>
+    </div>
+<!-- WEEKLY SUMMARY -->
+<div class="section">
+  <h2>Weekly Summary</h2>
+  <ul id="weeklySummary"></ul>
+</div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
